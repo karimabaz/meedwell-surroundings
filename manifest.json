@@ -3206,7 +3206,7 @@
         "licence_version": "1.0",
         "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "licence_tier": 1,
-        "extra_conditions": "Recorded by Martin Scaiff — credit him by name in addition to Yarmonics",
+        "extra_conditions": "Recorded by Martin Scaiff, credit him by name in addition to Yarmonics",
         "modified": true,
         "modification_note": "Trimmed to its longest clean section, level matched to a common ambience bed level with a single static gain (no dynamic range compression was applied at any point), and re-encoded to Opus."
       },

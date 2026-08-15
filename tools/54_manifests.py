@@ -401,9 +401,9 @@ def write_attribution(ship, review):
     for e in nc:
         a = e["attribution"]
         L.append(f"- **[{e['display_name']}]({a['sound_page_url']})** by "
-                 f"[{a['recordist_name']}]({a['recordist_profile_url']}) — "
+                 f"[{a['recordist_name']}]({a['recordist_profile_url']}), "
                  f"{a['licence_short']}"
-                 + (f" — {a['extra_conditions']}" if a["extra_conditions"]
+                 + (f", {a['extra_conditions']}" if a["extra_conditions"]
                     else ""))
     L.append("")
     L.append(f"**{len(cond)} recordings carry conditions beyond their "
@@ -414,7 +414,7 @@ def write_attribution(ship, review):
         a = e["attribution"]
         L.append(f"- **[{e['display_name']}]({a['sound_page_url']})** by "
                  f"[{a['recordist_name']}]({a['recordist_profile_url']}) "
-                 f"({a['licence_short']}) — {a['extra_conditions']}")
+                 f"({a['licence_short']}), {a['extra_conditions']}")
     L.append("")
     L.append("> **445956** was uploaded by Yarmonics but **recorded by Martin "
              "Scaiff**. Both must be credited by name: the entry below names "
@@ -437,8 +437,8 @@ def write_attribution(ship, review):
                    if e["category_number"] else "uncategorised")
             L.append(f"- **[{e['display_name']}]({a['sound_page_url']})** "
                      f"by [{a['recordist_name']}]({a['recordist_profile_url']}) "
-                     f"— [{a['licence_short'] or a['licence_name']}]"
-                     f"({a['licence_url']}) — {cat} — "
+                     f",  [{a['licence_short'] or a['licence_name']}]"
+                     f"({a['licence_url']}), {cat}, "
                      f"*modified: trimmed, level matched and re-encoded*")
             if a["extra_conditions"]:
                 L.append(f"    - Condition from the recordist: "
@@ -455,7 +455,7 @@ def write_attribution(ship, review):
     if review:
         L.append("---")
         L.append("")
-        L.append("## Held for review — not currently shipping")
+        L.append("## Held for review, not currently shipping")
         L.append("")
         L.append("These recordings were processed but are held back pending a "
                  "listening check. They are credited here so that promoting any "
@@ -472,10 +472,10 @@ def write_attribution(ship, review):
                     a = e["attribution"]
                     L.append(f"- **[{e['display_name']}]({a['sound_page_url']})** "
                              f"by [{a['recordist_name']}]"
-                             f"({a['recordist_profile_url']}) — "
+                             f"({a['recordist_profile_url']}), "
                              f"[{a['licence_short'] or a['licence_name']}]"
-                             f"({a['licence_url']}) — held in "
-                             f"`{e['review']['folder']}` — "
+                             f"({a['licence_url']}), held in "
+                             f"`{e['review']['folder']}`, "
                              f"*modified: trimmed, level matched and re-encoded*")
                     if a["extra_conditions"]:
                         L.append(f"    - Condition from the recordist: "

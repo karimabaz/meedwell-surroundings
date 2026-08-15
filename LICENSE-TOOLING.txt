@@ -1,10 +1,10 @@
-Meedwell Surroundings: licence for the TOOLING ONLY
+Meedwell Surroundings: license for the TOOLING ONLY
 ===================================================
 
-This licence covers the scripts in tools/ and nothing else.
+This license covers the scripts in tools/ and nothing else.
 
 It does NOT cover the audio recordings published as release assets of
-this repository. Each recording carries its own licence from its
+this repository. Each recording carries its own license from its
 original recordist, listed per file in ATTRIBUTION.md and manifest.json.
 Nor does it cover manifest.json or ATTRIBUTION.md, which are released
 under CC0 1.0 as factual records of other people's work.

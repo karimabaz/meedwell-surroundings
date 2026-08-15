@@ -11,14 +11,14 @@ itself is published as release assets, never as tracked files.
 
 ## The licensing, plainly
 
-**The recordings are not covered by Meedwell's AGPL-3.0 licence, and this
-repository does not carry a single licence that covers everything in it.**
+**The recordings are not covered by Meedwell's AGPL-3.0 license, and this
+repository does not carry a single license that covers everything in it.**
 
-Each recording keeps the licence its original recordist chose. Those licences
+Each recording keeps the license its original recordist chose. Those licenses
 differ from one file to the next, and they are listed per file in
 [`ATTRIBUTION.md`](ATTRIBUTION.md) and in `manifest.json`.
 
-| What | Licence |
+| What | License |
 |---|---|
 | The recordings | Per file. See `ATTRIBUTION.md`. Currently 90 CC0 1.0, 19 CC BY 4.0, 2 CC BY 3.0 |
 | The tooling in `tools/` | AGPL-3.0-only, in [`LICENSE-TOOLING.txt`](LICENSE-TOOLING.txt), which covers the tooling and nothing else |
@@ -33,7 +33,7 @@ appears against every file.
 restriction.** Two CC BY-NC files were considered and deliberately left out, so
 nothing here constrains what Meedwell may become.
 
-### Nine recordings carry conditions beyond their licence
+### Nine recordings carry conditions beyond their license
 
 These are reproduced word for word in `ATTRIBUTION.md` and in each manifest
 entry's `attribution.extra_conditions`, and the app surfaces them. Two are worth
