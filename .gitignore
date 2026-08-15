@@ -1,0 +1,36 @@
+# Audio never enters this repository.
+#
+# The library is roughly 540 MiB of Opus. It ships as GitHub RELEASE ASSETS,
+# which have no bandwidth limit, and never as tracked files.
+#
+# Git LFS is deliberately NOT used: it is metered at 1 GiB of bandwidth a month,
+# which an app fetching packs would exhaust within days of release. This is the
+# mistake this file exists to make impossible.
+*.opus
+*.wav
+*.flac
+*.aiff
+*.aif
+*.mp3
+*.m4a
+*.ogg
+
+# The pack archives, likewise.
+*.tar.gz
+*.tar
+*.zip
+*.7z
+
+# Local staging.
+/dist/
+/work/
+/final/
+/previews/
+
+# Editor and OS junk.
+.DS_Store
+Thumbs.db
+*.swp
+*~
+__pycache__/
+*.pyc
