@@ -1,6 +1,6 @@
 # Meedwell Surroundings
 
-The ambience library for [Meedwell](https://github.com/Kamsiob/meedwell): 111 field
+The ambience library for Meedwell: 111 field
 recordings, 19 hours, matched to a common bed level so they sit together without
 one being noticeably louder than the next.
 
@@ -11,7 +11,7 @@ itself is published as release assets, never as tracked files.
 
 ## The licensing, plainly
 
-**The recordings are not covered by Meedwell's AGPL-3.0 license, and this
+**The recordings are not covered by Meedwell's license, and this
 repository does not carry a single license that covers everything in it.**
 
 Each recording keeps the license its original recordist chose. Those licenses
@@ -21,7 +21,7 @@ differ from one file to the next, and they are listed per file in
 | What | License |
 |---|---|
 | The recordings | Per file. See `ATTRIBUTION.md`. Currently 90 CC0 1.0, 19 CC BY 4.0, 2 CC BY 3.0 |
-| The tooling in `tools/` | AGPL-3.0-only, in [`LICENSE-TOOLING.txt`](LICENSE-TOOLING.txt), which covers the tooling and nothing else |
+| The tooling in `tools/` | Copyright B7 Collective LLC, all rights reserved; see [`LICENSE-TOOLING.txt`](LICENSE-TOOLING.txt), which covers the tooling and nothing else |
 | `manifest.json` and `ATTRIBUTION.md` | CC0 1.0. They are facts about other people's work |
 
 Every recording in this library was **trimmed to its longest clean section,

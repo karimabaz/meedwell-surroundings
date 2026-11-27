@@ -4,7 +4,7 @@ Every recording was trimmed to its longest clean section, level matched to a
 common ambience bed with a single static gain, and re-encoded to Ogg Opus at
 48 kHz stereo. No dynamic range compression was applied to any file at any point.
 
-**The recordings are not covered by Meedwell's AGPL-3.0 license.** Each keeps the
+**The recordings are not covered by Meedwell's license.** Each keeps the
 license its recordist chose: 90 CC0 1.0, 19 CC BY 4.0, 2 CC BY 3.0. Per-file
 credits, license versions, source links and modification statements are in
 `ATTRIBUTION.md` and in `manifest.json`. Nine recordings carry conditions beyond
